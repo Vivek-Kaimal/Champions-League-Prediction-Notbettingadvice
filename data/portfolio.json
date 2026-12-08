@@ -756,9 +756,11 @@
     },
     {
       "competition": "UCL",
-      "status": "open",
+      "status": "cashed_out",
       "placed": "2026-11-15",
-      "notes": [],
+      "notes": [
+        "Cashed out 9 Dec at stake. Sporting drew at Roma and moved to 8th; Stuttgart (19th, 7 pts) still had bottom risk. Closed to cut the number of teams and reduce risk."
+      ],
       "id": 25,
       "type": "Double",
       "market": "Finish 9th-24th",
@@ -774,14 +776,16 @@
           1.16
         ]
       ],
-      "cashout_value": 1007.75,
-      "cashout_value_date": "2026-11-26"
+      "cashout": 1000.0,
+      "closed": "2026-12-09"
     },
     {
       "competition": "UCL",
-      "status": "open",
+      "status": "cashed_out",
       "placed": "2026-11-15",
-      "notes": [],
+      "notes": [
+        "Cashed out 9 Dec at stake, same reasons as bet 25."
+      ],
       "id": 26,
       "type": "Double",
       "market": "Finish 9th-24th",
@@ -797,14 +801,16 @@
           1.16
         ]
       ],
-      "cashout_value": 1007.75,
-      "cashout_value_date": "2026-11-26"
+      "cashout": 1000.0,
+      "closed": "2026-12-09"
     },
     {
       "competition": "UCL",
-      "status": "open",
+      "status": "cashed_out",
       "placed": "2026-11-15",
-      "notes": [],
+      "notes": [
+        "Cashed out 9 Dec at $1,238.87 (+$238.87). Galatasaray safe (12th, 10 pts) but Atlético 20th on 7 pts with bottom risk; with only 5 teams near-certain for the top 8 and 3 places open, risk had risen. Locked in profit."
+      ],
       "id": 27,
       "type": "Double",
       "market": "Finish 9th-24th",
@@ -820,14 +826,16 @@
           1.33
         ]
       ],
-      "cashout_value": 1185.19,
-      "cashout_value_date": "2026-11-26"
+      "cashout": 1238.87,
+      "closed": "2026-12-09"
     },
     {
       "competition": "UCL",
-      "status": "open",
+      "status": "cashed_out",
       "placed": "2026-11-15",
-      "notes": [],
+      "notes": [
+        "Cashed out 9 Dec at $1,238.87 (+$238.87), same reasons as bet 27."
+      ],
       "id": 28,
       "type": "Double",
       "market": "Finish 9th-24th",
@@ -843,14 +851,16 @@
           1.33
         ]
       ],
-      "cashout_value": 1185.19,
-      "cashout_value_date": "2026-11-26"
+      "cashout": 1238.87,
+      "closed": "2026-12-09"
     },
     {
       "competition": "UCL",
-      "status": "open",
+      "status": "cashed_out",
       "placed": "2026-11-15",
-      "notes": [],
+      "notes": [
+        "Cashed out 9 Dec at $1,238.87 (+$238.87), same reasons as bet 27."
+      ],
       "id": 29,
       "type": "Double",
       "market": "Finish 9th-24th",
@@ -866,8 +876,8 @@
           1.33
         ]
       ],
-      "cashout_value": 1185.19,
-      "cashout_value_date": "2026-11-26"
+      "cashout": 1238.87,
+      "closed": "2026-12-09"
     },
     {
       "competition": "UCL",
@@ -950,6 +960,64 @@
       "cashout_value": 1000.0,
       "cashout": 888.89,
       "closed": "2026-11-25"
+    },
+    {
+      "competition": "UCL",
+      "status": "cashed_out",
+      "placed": "2026-12-03",
+      "id": 33,
+      "type": "Four-fold",
+      "market": "Finish 9th-24th",
+      "stake": 1000,
+      "returns": 2708.33,
+      "legs": [
+        [
+          "Porto",
+          1.16
+        ],
+        [
+          "Aston Villa",
+          1.18
+        ],
+        [
+          "Fenerbahçe",
+          1.25
+        ],
+        [
+          "Bodø/Glimt",
+          1.57
+        ]
+      ],
+      "closed": "2026-12-09",
+      "cashout": 1000.0,
+      "notes": [
+        "Cashed out at stake. Four legs gave about a 25% chance against the 37% needed to beat the stake; same lesson as bet 24."
+      ]
+    },
+    {
+      "competition": "UCL",
+      "status": "cashed_out",
+      "placed": "2026-12-03",
+      "id": 34,
+      "type": "Double",
+      "market": "Finish 9th-24th",
+      "stake": 1000,
+      "returns": 1477.27,
+      "legs": [
+        [
+          "Fenerbahçe",
+          1.25
+        ],
+        [
+          "Aston Villa",
+          1.18
+        ]
+      ],
+      "closed": "2026-12-09",
+      "cashout": 919.2,
+      "notes": [
+        "Cashed out 9 Dec at $919.20 (−$80.80). Villa drew with PSG and moved to 9th on 10 pts: top-8 risk rose to about 28%."
+      ]
     }
   ],
   "benfica": {

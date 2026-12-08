@@ -1,22 +1,22 @@
 window.DATA = {
- "updated": "2026-11-26",
- "last_matchday": 5,
+ "updated": "2026-12-09",
+ "last_matchday": 6,
  "runs": 40000,
  "summary": {
   "capital": 8000,
-  "open_stake": 5000,
-  "open_value": 5571.07,
-  "staked": 36600,
-  "max_return": 40353.94,
-  "realised": 1460.32,
+  "open_stake": 0,
+  "open_value": 0,
+  "staked": 38600,
+  "max_return": 40696.13,
+  "realised": 2096.13,
   "target_profit": 3000,
-  "expected_return": 37910.0,
-  "chance_profit": 0.664,
-  "chance_target": 0.432,
+  "expected_return": 40696.0,
+  "chance_profit": 1.0,
+  "chance_target": 0.0,
   "chance_total_loss": 0.0,
-  "median_return": 37632.0,
-  "p10": 33060.0,
-  "p90": 40354.0,
+  "median_return": 40696.0,
+  "p10": 40696.0,
+  "p90": 40696.0,
   "benfica_chance": 0.877
  },
  "bets": [
@@ -836,9 +836,11 @@ window.DATA = {
   },
   {
    "competition": "UCL",
-   "status": "open",
+   "status": "cashed_out",
    "placed": "2026-11-15",
-   "notes": [],
+   "notes": [
+    "Cashed out 9 Dec at stake. Sporting drew at Roma and moved to 8th; Stuttgart (19th, 7 pts) still had bottom risk. Closed to cut the number of teams and reduce risk."
+   ],
    "id": 25,
    "type": "Double",
    "market": "Finish 9th-24th",
@@ -854,17 +856,19 @@ window.DATA = {
      1.16
     ]
    ],
-   "cashout_value": 1007.75,
-   "cashout_value_date": "2026-11-26",
+   "cashout": 1000.0,
+   "closed": "2026-12-09",
    "odds": 1.36,
    "implied": 0.735,
-   "chance": 0.667
+   "chance": 0.0
   },
   {
    "competition": "UCL",
-   "status": "open",
+   "status": "cashed_out",
    "placed": "2026-11-15",
-   "notes": [],
+   "notes": [
+    "Cashed out 9 Dec at stake, same reasons as bet 25."
+   ],
    "id": 26,
    "type": "Double",
    "market": "Finish 9th-24th",
@@ -880,17 +884,19 @@ window.DATA = {
      1.16
     ]
    ],
-   "cashout_value": 1007.75,
-   "cashout_value_date": "2026-11-26",
+   "cashout": 1000.0,
+   "closed": "2026-12-09",
    "odds": 1.36,
    "implied": 0.735,
-   "chance": 0.667
+   "chance": 0.0
   },
   {
    "competition": "UCL",
-   "status": "open",
+   "status": "cashed_out",
    "placed": "2026-11-15",
-   "notes": [],
+   "notes": [
+    "Cashed out 9 Dec at $1,238.87 (+$238.87). Galatasaray safe (12th, 10 pts) but Atlético 20th on 7 pts with bottom risk; with only 5 teams near-certain for the top 8 and 3 places open, risk had risen. Locked in profit."
+   ],
    "id": 27,
    "type": "Double",
    "market": "Finish 9th-24th",
@@ -906,17 +912,19 @@ window.DATA = {
      1.33
     ]
    ],
-   "cashout_value": 1185.19,
-   "cashout_value_date": "2026-11-26",
+   "cashout": 1238.87,
+   "closed": "2026-12-09",
    "odds": 1.52,
    "implied": 0.656,
-   "chance": 0.664
+   "chance": 0.0
   },
   {
    "competition": "UCL",
-   "status": "open",
+   "status": "cashed_out",
    "placed": "2026-11-15",
-   "notes": [],
+   "notes": [
+    "Cashed out 9 Dec at $1,238.87 (+$238.87), same reasons as bet 27."
+   ],
    "id": 28,
    "type": "Double",
    "market": "Finish 9th-24th",
@@ -932,17 +940,19 @@ window.DATA = {
      1.33
     ]
    ],
-   "cashout_value": 1185.19,
-   "cashout_value_date": "2026-11-26",
+   "cashout": 1238.87,
+   "closed": "2026-12-09",
    "odds": 1.52,
    "implied": 0.656,
-   "chance": 0.664
+   "chance": 0.0
   },
   {
    "competition": "UCL",
-   "status": "open",
+   "status": "cashed_out",
    "placed": "2026-11-15",
-   "notes": [],
+   "notes": [
+    "Cashed out 9 Dec at $1,238.87 (+$238.87), same reasons as bet 27."
+   ],
    "id": 29,
    "type": "Double",
    "market": "Finish 9th-24th",
@@ -958,11 +968,11 @@ window.DATA = {
      1.33
     ]
    ],
-   "cashout_value": 1185.19,
-   "cashout_value_date": "2026-11-26",
+   "cashout": 1238.87,
+   "closed": "2026-12-09",
    "odds": 1.52,
    "implied": 0.656,
-   "chance": 0.664
+   "chance": 0.0
   },
   {
    "competition": "UCL",
@@ -1054,57 +1064,86 @@ window.DATA = {
    "odds": 1.33,
    "implied": 0.75,
    "chance": 0.0
+  },
+  {
+   "competition": "UCL",
+   "status": "cashed_out",
+   "placed": "2026-12-03",
+   "id": 33,
+   "type": "Four-fold",
+   "market": "Finish 9th-24th",
+   "stake": 1000,
+   "returns": 2708.33,
+   "legs": [
+    [
+     "Porto",
+     1.16
+    ],
+    [
+     "Aston Villa",
+     1.18
+    ],
+    [
+     "Fenerbahçe",
+     1.25
+    ],
+    [
+     "Bodø/Glimt",
+     1.57
+    ]
+   ],
+   "closed": "2026-12-09",
+   "cashout": 1000.0,
+   "notes": [
+    "Cashed out at stake. Four legs gave about a 25% chance against the 37% needed to beat the stake; same lesson as bet 24."
+   ],
+   "odds": 2.71,
+   "implied": 0.369,
+   "chance": 0.0
+  },
+  {
+   "competition": "UCL",
+   "status": "cashed_out",
+   "placed": "2026-12-03",
+   "id": 34,
+   "type": "Double",
+   "market": "Finish 9th-24th",
+   "stake": 1000,
+   "returns": 1477.27,
+   "legs": [
+    [
+     "Fenerbahçe",
+     1.25
+    ],
+    [
+     "Aston Villa",
+     1.18
+    ]
+   ],
+   "closed": "2026-12-09",
+   "cashout": 919.2,
+   "notes": [
+    "Cashed out 9 Dec at $919.20 (−$80.80). Villa drew with PSG and moved to 9th on 10 pts: top-8 risk rose to about 28%."
+   ],
+   "odds": 1.48,
+   "implied": 0.677,
+   "chance": 0.0
   }
  ],
- "teams": [
-  {
-   "team": "Atlético",
-   "exposure": 3000,
-   "rating": 91.0,
-   "rating_source": "estimate",
-   "forecast": 10,
-   "current": 18,
-   "chance_band": 0.799,
-   "top8": 0.072,
-   "bottom12": 0.129
-  },
-  {
-   "team": "Stuttgart",
-   "exposure": 2000,
-   "rating": 90.0,
-   "rating_source": "estimate",
-   "forecast": 19,
-   "current": 17,
-   "chance_band": 0.807,
-   "top8": 0.072,
-   "bottom12": 0.121
-  },
-  {
-   "team": "Sporting",
-   "exposure": 2000,
-   "rating": 91.4,
-   "rating_source": "opta",
-   "forecast": 16,
-   "current": 9,
-   "chance_band": 0.831,
-   "top8": 0.161,
-   "bottom12": 0.008
-  },
-  {
-   "team": "Galatasaray",
-   "exposure": 3000,
-   "rating": 87.5,
-   "rating_source": "estimate",
-   "forecast": 15,
-   "current": 14,
-   "chance_band": 0.836,
-   "top8": 0.107,
-   "bottom12": 0.056
-  }
- ],
+ "teams": [],
  "current": [
   {
    "position": 1,
+   "team": "Barcelona",
+   "played": 6,
+   "won": 5,
+   "drawn": 0,
+   "lost": 1,
+   "goal_diff": 12,
+   "points": 15
+  },
+  {
+   "position": 2,
    "team": "Real Madrid",
    "played": 5,
    "won": 5,
@@ -1114,33 +1153,23 @@ window.DATA = {
    "points": 15
   },
   {
-   "position": 2,
+   "position": 3,
    "team": "PSG",
-   "played": 5,
+   "played": 6,
    "won": 4,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 0,
    "goal_diff": 15,
-   "points": 13
+   "points": 14
   },
   {
-   "position": 3,
+   "position": 4,
    "team": "Como",
    "played": 5,
    "won": 4,
    "drawn": 0,
    "lost": 1,
    "goal_diff": 14,
-   "points": 12
-  },
-  {
-   "position": 4,
-   "team": "Barcelona",
-   "played": 5,
-   "won": 4,
-   "drawn": 0,
-   "lost": 1,
-   "goal_diff": 11,
    "points": 12
   },
   {
@@ -1175,26 +1204,36 @@ window.DATA = {
   },
   {
    "position": 8,
-   "team": "Man City",
-   "played": 5,
+   "team": "Sporting",
+   "played": 6,
+   "won": 3,
+   "drawn": 2,
+   "lost": 1,
+   "goal_diff": 4,
+   "points": 11
+  },
+  {
+   "position": 9,
+   "team": "Aston Villa",
+   "played": 6,
    "won": 3,
    "drawn": 1,
-   "lost": 1,
+   "lost": 2,
    "goal_diff": 5,
    "points": 10
   },
   {
-   "position": 9,
-   "team": "Sporting",
-   "played": 5,
+   "position": 10,
+   "team": "Man City",
+   "played": 6,
    "won": 3,
    "drawn": 1,
-   "lost": 1,
+   "lost": 2,
    "goal_diff": 4,
    "points": 10
   },
   {
-   "position": 10,
+   "position": 11,
    "team": "Dortmund",
    "played": 5,
    "won": 3,
@@ -1204,17 +1243,17 @@ window.DATA = {
    "points": 10
   },
   {
-   "position": 11,
-   "team": "Aston Villa",
-   "played": 5,
+   "position": 12,
+   "team": "Galatasaray",
+   "played": 6,
    "won": 3,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 2,
-   "goal_diff": 5,
-   "points": 9
+   "goal_diff": 0,
+   "points": 10
   },
   {
-   "position": 12,
+   "position": 13,
    "team": "Inter",
    "played": 5,
    "won": 3,
@@ -1224,37 +1263,47 @@ window.DATA = {
    "points": 9
   },
   {
-   "position": 13,
-   "team": "Club Brugge",
-   "played": 5,
-   "won": 3,
-   "drawn": 0,
-   "lost": 2,
-   "goal_diff": 1,
-   "points": 9
-  },
-  {
    "position": 14,
-   "team": "Galatasaray",
-   "played": 5,
+   "team": "Club Brugge",
+   "played": 6,
    "won": 3,
    "drawn": 0,
-   "lost": 2,
+   "lost": 3,
    "goal_diff": 0,
    "points": 9
   },
   {
    "position": 15,
-   "team": "Bayern",
-   "played": 5,
-   "won": 2,
-   "drawn": 2,
-   "lost": 1,
-   "goal_diff": 6,
-   "points": 8
+   "team": "Villarreal",
+   "played": 6,
+   "won": 3,
+   "drawn": 0,
+   "lost": 3,
+   "goal_diff": -3,
+   "points": 9
   },
   {
    "position": 16,
+   "team": "Bayern",
+   "played": 6,
+   "won": 2,
+   "drawn": 2,
+   "lost": 2,
+   "goal_diff": 4,
+   "points": 8
+  },
+  {
+   "position": 17,
+   "team": "Man Utd",
+   "played": 6,
+   "won": 2,
+   "drawn": 2,
+   "lost": 2,
+   "goal_diff": 0,
+   "points": 8
+  },
+  {
+   "position": 18,
    "team": "Fenerbahçe",
    "played": 5,
    "won": 2,
@@ -1264,7 +1313,7 @@ window.DATA = {
    "points": 8
   },
   {
-   "position": 17,
+   "position": 19,
    "team": "Stuttgart",
    "played": 5,
    "won": 2,
@@ -1274,7 +1323,7 @@ window.DATA = {
    "points": 7
   },
   {
-   "position": 18,
+   "position": 20,
    "team": "Atlético",
    "played": 5,
    "won": 2,
@@ -1284,17 +1333,37 @@ window.DATA = {
    "points": 7
   },
   {
-   "position": 19,
-   "team": "Man Utd",
-   "played": 5,
+   "position": 21,
+   "team": "Viking",
+   "played": 6,
    "won": 2,
    "drawn": 1,
-   "lost": 2,
-   "goal_diff": 0,
+   "lost": 3,
+   "goal_diff": -2,
    "points": 7
   },
   {
-   "position": 20,
+   "position": 22,
+   "team": "Napoli",
+   "played": 6,
+   "won": 2,
+   "drawn": 1,
+   "lost": 3,
+   "goal_diff": -4,
+   "points": 7
+  },
+  {
+   "position": 23,
+   "team": "Leipzig",
+   "played": 6,
+   "won": 2,
+   "drawn": 1,
+   "lost": 3,
+   "goal_diff": -4,
+   "points": 7
+  },
+  {
+   "position": 24,
    "team": "Bodø/Glimt",
    "played": 5,
    "won": 2,
@@ -1304,7 +1373,17 @@ window.DATA = {
    "points": 7
   },
   {
-   "position": 21,
+   "position": 25,
+   "team": "Roma",
+   "played": 6,
+   "won": 1,
+   "drawn": 3,
+   "lost": 2,
+   "goal_diff": 2,
+   "points": 6
+  },
+  {
+   "position": 26,
    "team": "LASK",
    "played": 5,
    "won": 2,
@@ -1314,7 +1393,7 @@ window.DATA = {
    "points": 6
   },
   {
-   "position": 22,
+   "position": 27,
    "team": "Porto",
    "played": 5,
    "won": 2,
@@ -1324,37 +1403,7 @@ window.DATA = {
    "points": 6
   },
   {
-   "position": 23,
-   "team": "Leipzig",
-   "played": 5,
-   "won": 2,
-   "drawn": 0,
-   "lost": 3,
-   "goal_diff": -4,
-   "points": 6
-  },
-  {
-   "position": 24,
-   "team": "Villarreal",
-   "played": 5,
-   "won": 2,
-   "drawn": 0,
-   "lost": 3,
-   "goal_diff": -5,
-   "points": 6
-  },
-  {
-   "position": 25,
-   "team": "Roma",
-   "played": 5,
-   "won": 1,
-   "drawn": 2,
-   "lost": 2,
-   "goal_diff": 2,
-   "points": 5
-  },
-  {
-   "position": 26,
+   "position": 28,
    "team": "Shakhtar",
    "played": 5,
    "won": 1,
@@ -1364,27 +1413,17 @@ window.DATA = {
    "points": 4
   },
   {
-   "position": 27,
-   "team": "Viking",
-   "played": 5,
+   "position": 29,
+   "team": "Slavia Praha",
+   "played": 6,
    "won": 1,
    "drawn": 1,
-   "lost": 3,
+   "lost": 4,
    "goal_diff": -3,
    "points": 4
   },
   {
-   "position": 28,
-   "team": "Napoli",
-   "played": 5,
-   "won": 1,
-   "drawn": 1,
-   "lost": 3,
-   "goal_diff": -5,
-   "points": 4
-  },
-  {
-   "position": 29,
+   "position": 30,
    "team": "Lille",
    "played": 5,
    "won": 1,
@@ -1394,7 +1433,7 @@ window.DATA = {
    "points": 4
   },
   {
-   "position": 30,
+   "position": 31,
    "team": "PSV",
    "played": 5,
    "won": 1,
@@ -1404,37 +1443,37 @@ window.DATA = {
    "points": 4
   },
   {
-   "position": 31,
+   "position": 32,
    "team": "AEK Athens",
-   "played": 5,
+   "played": 6,
    "won": 1,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 4,
    "goal_diff": -7,
-   "points": 3
-  },
-  {
-   "position": 32,
-   "team": "Feyenoord",
-   "played": 5,
-   "won": 1,
-   "drawn": 0,
-   "lost": 4,
-   "goal_diff": -8,
-   "points": 3
+   "points": 4
   },
   {
    "position": 33,
-   "team": "Sabah",
-   "played": 5,
+   "team": "Feyenoord",
+   "played": 6,
    "won": 1,
    "drawn": 0,
-   "lost": 4,
+   "lost": 5,
    "goal_diff": -9,
    "points": 3
   },
   {
    "position": 34,
+   "team": "Sabah",
+   "played": 6,
+   "won": 1,
+   "drawn": 0,
+   "lost": 5,
+   "goal_diff": -11,
+   "points": 3
+  },
+  {
+   "position": 35,
    "team": "Lens",
    "played": 5,
    "won": 1,
@@ -1442,16 +1481,6 @@ window.DATA = {
    "lost": 4,
    "goal_diff": -14,
    "points": 3
-  },
-  {
-   "position": 35,
-   "team": "Slavia Praha",
-   "played": 5,
-   "won": 0,
-   "drawn": 1,
-   "lost": 4,
-   "goal_diff": -5,
-   "points": 1
   },
   {
    "position": 36,
@@ -1794,6 +1823,48 @@ window.DATA = {
     "30": 0.0,
     "31": 0.0,
     "32": 0.0
+   }
+  },
+  {
+   "matchday": 6,
+   "date": "2026-12-09",
+   "chance_profit": 1.0,
+   "expected_return": 40696.0,
+   "bets": {
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "7": 0.0,
+    "8": 0.0,
+    "9": 0.0,
+    "10": 0.0,
+    "11": 0.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "15": 0.0,
+    "16": 0.0,
+    "17": 0.0,
+    "18": 0.0,
+    "19": 0.0,
+    "20": 0.0,
+    "21": 0.0,
+    "22": 0.0,
+    "23": 0.0,
+    "24": 0.0,
+    "25": 0.0,
+    "26": 0.0,
+    "27": 0.0,
+    "28": 0.0,
+    "29": 0.0,
+    "30": 0.0,
+    "31": 0.0,
+    "32": 0.0,
+    "33": 0.0,
+    "34": 0.0
    }
   }
  ]

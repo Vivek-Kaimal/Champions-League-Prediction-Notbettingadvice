@@ -29,14 +29,15 @@ A season-long test of one idea: that historical data, structure and judgement ca
 | | |
 |---|---|
 | Stake | **$8,000** |
-| Realised profit | **+$1,460.32** (+18.3% on stake · 49% of target) |
-| Portfolio value | **$10,031.39** (cash $4,460.32 + open bets at cash-out value $5,571.07, 26 Nov) |
+| Realised profit | **+$2,096.13** (+26.2% on stake · 70% of target) |
+| Portfolio value | **$10,096.13** (all cash, no open bets, 9 Dec) |
 | Round 1 | $7,500 across 8 bets · **UCL bets cashed out 14 Oct, +$445.54** · **Benfica cashed out 24 Oct, +$763.30** |
 | Round 2 | **$6,000 across 4 four-folds, placed 20 Oct** · 2 Stuttgart bets cashed out at stake 21 Oct · 2 open ($3,000), **cash-out value $4,539.67 on 22 Oct (+$1,539.67)** |
 | Round 3 | **$3,500 across 4 trebles, placed 24 Oct**: Brugge/Dortmund/Shakhtar $1,000 · Villarreal/Sporting/PSV $1,000 · Atlético/Sporting/Stuttgart $750 · Napoli/Roma/Bodø $750 |
 | Round 4 | 3 four-folds, 9 teams, $4,500 (27 Oct) · **all closed 4–5 Nov: +$639.32** (bet 9 +$698.53 · bet 12 +$15.79 · bet 20 −$75.00) |
 | Round 5 | 3 doubles, $5,100 (7 Nov) · **closed at stake 15 Nov**, no loss |
-| Round 6 | **8 bets, $8,000 (15 Nov)**: Atlético + Galatasaray ×3 ($3,000) · Sporting + Stuttgart ×2 ($2,000) · Bayern top German team ×2 ($2,000) · Betis + Roma + Inter + Man Utd four-fold ($1,000) · **25 Nov: both Bayern bets cashed out ($888.89 each) after Kane and Olise injuries; four-fold cashed out ($834.38): −$388** · 5 bets ($5,000) still open |
+| Round 6 | **8 bets, $8,000 (15 Nov)**: Atlético + Galatasaray ×3 ($3,000) · Sporting + Stuttgart ×2 ($2,000) · Bayern top German team ×2 ($2,000) · Betis + Roma + Inter + Man Utd four-fold ($1,000) · **25 Nov: both Bayern bets cashed out ($888.89 each) after Kane and Olise injuries; four-fold cashed out ($834.38): −$388** · **9 Dec: remaining 5 bets cashed out: Atlético/Galatasaray ×3 at $1,238.87 (+$716.61), Sporting/Stuttgart ×2 at stake** |
+| Round 7 | 2 bets, $2,000 (3 Dec), built from a combined expected table (Claude's calls + Wick's calls): Porto/Villa/Fenerbahçe/Bodø four-fold · Fenerbahçe/Villa double · **both cashed out by 9 Dec: four-fold at stake, double $919.20 (−$80.80)** |
 | Target | **+$3,000 profit** (37.5% on stake) · floor: capital returned |
 | Rules | **Mainly two-team pots from MD5** · readjust when circumstances change (injuries, a rival's form) · capital first: cash out when in profit and risk rises, rebuild after each matchday |
 
@@ -55,6 +56,7 @@ Details: [portfolio.md](portfolio.md) · Proof: [evidence/](evidence/) · Foreca
 | MD4 | – | – | – | **All bets closed 4–5 Nov: +$639.32.** Inter won 3–0, Como 9–1, Brugge 2–1, but Napoli lost 1–4 and Villarreal 0–6. Values had peaked on 22 Oct. Realised to date **+$1,848.16**, no capital lost. [Review](reports/md04.md) |
 | MD5 (Tue) | – | – | – | Galatasaray 1–0 Villa, Slovan 0–2 Betis (Betis 4th: top-8 risk), Arsenal 1–1 Dortmund. Kane (ankle, ~3 months) and Olise injured 21 Nov: **both Bayern bets and the four-fold cashed out 25 Nov, −$388.** Realised to date **+$1,460.32**. Open: Atlético/Galatasaray ×3 ($1,259.26 each), Sporting/Stuttgart ×2 ($1,000 each) |
 | MD5 | – | – | – | Atlético 2–0 Viking (18th), Inter 2–0 Stuttgart (17th), Sporting 2–2 Man Utd (9th), Galatasaray 14th: all four open teams inside 9th–24th. **Lille 2–1 Bayern** and Betis up to 6th, Roma 25th: the 25 Nov exits were right. Cash-out 26 Nov: Sporting/Stuttgart $1,007.75, Atlético/Galatasaray $1,185.19 |
+| MD6 (Tue) | – | – | – | Bayern 3–5 Slavia (16th), Villa 1–1 PSG (9th), Roma 0–0 Sporting (8th), AEK 3–3 Galatasaray (12th). Only 5 teams near-certain for the top 8, 3 places open and risk rising: **all bets cashed out 9 Dec.** Realised **+$2,096.13**, all capital back in cash |
 
 \*Stress test: 40,000 simulated seasons ([tools/update.py](tools/update.py)), built with Claude as a check on my own judgement.
 

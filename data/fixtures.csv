@@ -90,22 +90,22 @@ matchday,home,away,home_goals,away_goals
 5,Slavia Praha,Villarreal,0,1
 5,Bodø/Glimt,LASK,1,0
 6,Arsenal,Real Madrid,,
-6,Bayern,Slavia Praha,,
-6,Barcelona,Man City,,
-6,Aston Villa,PSG,,
+6,Bayern,Slavia Praha,3,5
+6,Barcelona,Man City,2,1
+6,Aston Villa,PSG,1,1
 6,Liverpool,Porto,,
 6,Dortmund,Inter,,
 6,Stuttgart,Lille,,
-6,Roma,Sporting,,
+6,Roma,Sporting,0,0
 6,Real Betis,Como,,
 6,PSV,Atlético,,
-6,Man Utd,Leipzig,,
-6,Napoli,Club Brugge,,
+6,Man Utd,Leipzig,1,1
+6,Napoli,Club Brugge,2,1
 6,Lens,Bodø/Glimt,,
-6,AEK Athens,Galatasaray,,
+6,AEK Athens,Galatasaray,3,3
 6,LASK,Fenerbahçe,,
-6,Villarreal,Sabah,,
-6,Viking,Feyenoord,,
+6,Villarreal,Sabah,4,2
+6,Viking,Feyenoord,3,2
 6,Slovan,Shakhtar,,
 7,Real Betis,Arsenal,,
 7,Man Utd,Bayern,,

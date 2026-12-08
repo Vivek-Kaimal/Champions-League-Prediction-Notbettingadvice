@@ -2,7 +2,28 @@
 
 Opened **4 October 2026** ([bet365 screenshots](evidence/)). Champions League bets settle on the final league-phase table (28 Jan 2027); Benfica settles at the end of the Europa League league phase.
 
-## Round 6 · placed 15 Nov 2026 (current: bets 24, 30, 32 closed 25 Nov)
+## Round 7 · placed 3 Dec 2026 (closed by 9 Dec)
+
+| # | Selections (odds) | Market | Stake | Returns | Closed |
+|---|---|---|---|---|---|
+| 33 | Porto 1.16, Aston Villa 1.18, Fenerbahçe 1.25, Bodø/Glimt 1.57 | 9th–24th | $1,000 | $2,708.33 | Cashed out at stake |
+| 34 | Fenerbahçe 1.25, Aston Villa 1.18 | 9th–24th | $1,000 | $1,477.27 | Cashed out $919.20 (−$80.80) |
+
+**Why:** picked from a combined expected table: all 54 remaining games (MD6–MD8) called by Claude (ratings adjusted for Champions League form, Bayern marked down for Kane) and by me, then blended and simulated. Fenerbahçe was the best value on that table.
+
+**Closed:** the four-fold at stake, because four legs gave about a 25% chance against the 37% needed. The double was closed on 9 Dec after Villa drew with PSG and moved to 9th (about 28% top-8 risk).
+
+## 9 Dec: everything cashed out (+$635.81)
+
+After the first night of MD6 (Bayern 3–5 Slavia, Villa 1–1 PSG, Roma 0–0 Sporting, AEK 3–3 Galatasaray), only five teams looked certain for the top 8 (Barcelona, Real Madrid, PSG, Liverpool, Arsenal), leaving three places open, and Atlético (20th, 7 pts) and Villa carried rising risk. All remaining bets were closed:
+
+- Atlético/Galatasaray ×3 at $1,238.87 each: **+$716.61**
+- Sporting/Stuttgart ×2 at stake: $0
+- Fenerbahçe/Villa at $919.20: −$80.80
+
+**Realised to date: +$2,096.13** (70% of the $3,000 target). All capital is back in cash. Next: fewer teams (about three), only ones I am sure of.
+
+## Round 6 · placed 15 Nov 2026 (closed 25 Nov and 9 Dec)
 
 | # | Selections (odds) | Market | Stake | Returns |
 |---|---|---|---|---|
@@ -26,7 +47,7 @@ Opened **4 October 2026** ([bet365 screenshots](evidence/)). Champions League be
 - *Four-fold:* in hindsight both it and the Bayern bets were unnecessary, and the four-fold was the weakest idea: four teams means four ways to lose. Betis are 4th on 12 points with a top-8 risk, which grows as Bayern, Man City and Villa dip. Roma are on 4 points with a risk of finishing 25th or lower.
 - *Lesson:* things change during a league phase, so we readjust rather than hold on conviction.
 
-**Still open:** Atlético/Galatasaray ×3 (cash-out $1,259.26 each) and Sporting/Stuttgart ×2 ($1,000 each); $5,000 staked, worth $5,777.78. Realised to date +$1,460.32.
+**Closed 9 Dec:** Atlético/Galatasaray ×3 at $1,238.87 each and Sporting/Stuttgart ×2 at stake (see above).
 
 ## Round 5 · placed 7 Nov 2026 (closed 15 Nov at stake)
 
