@@ -21,7 +21,7 @@ After the first night of MD6 (Bayern 3–5 Slavia, Villa 1–1 PSG, Roma 0–0 S
 - Sporting/Stuttgart ×2 at stake: $0
 - Fenerbahçe/Villa at $919.20: −$80.80
 
-**Realised to date: +$2,096.13** (70% of the $3,000 target). All capital is back in cash. Next: fewer teams (about three), only ones I am sure of.
+**Realised to date: +$2,096.13** (70% of the $3,000 target). All capital is back in cash. **Sitting out for now (9 Dec):** the risk level has gone up and I am not comfortable with the predictions, so I am waiting for the rest of MD6 and more data before placing anything. Protecting the capital comes first. Any next bet: fewer teams (about three), only ones I am sure of.
 
 ## Round 6 · placed 15 Nov 2026 (closed 25 Nov and 9 Dec)
 
